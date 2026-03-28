@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Voyages | Bespoke Luxury Travel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'dark-gold': '#996515',
+                        'dark-gray': '#1A1A1A',
+                        black: '#0A0A0A',
+                    },
+                    fontFamily: {
+                        luxury: ['Cormorant Garamond', 'serif'],
+                        body: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white font-body">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 transition-all duration-500">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-luxury font-bold text-gold tracking-widest uppercase">luxe voyage</a>
+            
+            <div class="hidden md:flex space-x-10 uppercase text-xs tracking-[0.2em] font-medium">
+                <a href="index.html" class="text-gold hover:text-white transition-colors duration-300">Home</a>
+                <a href="about.html" class="hover:text-gold transition-colors duration-300">About</a>
+                <a href="services.html" class="hover:text-gold transition-colors duration-300">Services</a>
+                <a href="destinations.html" class="hover:text-gold transition-colors duration-300">Destinations</a>
+                <a href="contact.html" class="hover:text-gold transition-colors duration-300">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button id="theme-toggle" class="text-gold text-xl focus:outline-none hover:scale-110 transition-transform">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden text-gold text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black z-[100] flex flex-col justify-center items-center text-center space-y-8 uppercase text-xl font-luxury tracking-widest overflow-hidden">
+        <button id="mobile-menu-close" class="absolute top-10 right-10 text-gold text-3xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html" class="text-gold hover:text-white">Home</a>
+        <a href="about.html" class="hover:text-gold">About</a>
+        <a href="services.html" class="hover:text-gold">Services</a>
+        <a href="destinations.html" class="hover:text-gold">Destinations</a>
+        <a href="contact.html" class="hover:text-gold">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <div class="hero-video-container">
+            <!-- Using a high-quality luxury travel image as placeholder -->
+            <img src="images/hero.jpg" alt="Luxury Travel" class="hero-video w-full h-full object-cover">
+        </div>
+        
+        <div class="container mx-auto px-6 text-center z-10">
+            <h1 class="text-5xl md:text-8xl font-luxury font-bold mb-6 tracking-tight fade-in">
+                Redefining the Art of <br>
+                <span class="text-gold italic">Luxury Exploration</span>
+            </h1>
+            <p class="text-lg md:text-xl font-light mb-10 max-w-2xl mx-auto tracking-widest uppercase opacity-80 zoom-in">
+                Bespoke journeys for the world's most discerning travelers.
+            </p>
+            <div class="fade-in">
+                <a href="destinations.html" class="btn-luxury inline-block text-sm tracking-[0.3em] uppercase glow-gold">
+                    Discover Destinations
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce">
+            <span class="text-[10px] uppercase tracking-[0.5em] text-gold mb-2">Scroll</span>
+            <div class="w-[1px] h-10 bg-gold"></div>
+        </div>
+    </section>
+
+    <!-- Features / Intro -->
+    <section class="py-24 bg-black border-y border-gold/10">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-16 text-center">
+                <div class="fade-in">
+                    <div class="text-gold text-4xl mb-6"><i class="fas fa-gem"></i></div>
+                    <h3 class="text-2xl font-luxury mb-4">Exclusive Access</h3>
+                    <p class="text-gray-400 font-light leading-relaxed">
+                        Unlock hidden gems and private experiences unreachable by the standard traveler.
+                    </p>
+                </div>
+                <div class="fade-in">
+                    <div class="text-gold text-4xl mb-6"><i class="fas fa-concierge-bell"></i></div>
+                    <h3 class="text-2xl font-luxury mb-4">Personalized Service</h3>
+                    <p class="text-gray-400 font-light leading-relaxed">
+                        A dedicated travel specialist curating every detail of your journey with precision.
+                    </p>
+                </div>
+                <div class="fade-in">
+                    <div class="text-gold text-4xl mb-6"><i class="fas fa-map-marked-alt"></i></div>
+                    <h3 class="text-2xl font-luxury mb-4">Seamless Logistics</h3>
+                    <p class="text-gray-400 font-light leading-relaxed">
+                        From private jets to luxury transfers, we handle the complexity while you enjoy the voyage.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlighted Destination -->
+    <section class="py-24 bg-dark-gray relative overflow-hidden">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="slide-in-left">
+                <h2 class="text-4xl md:text-6xl font-luxury mb-8">The Amalfi Coast <br> <span class="text-gold italic">Private Villa</span></h2>
+                <p class="text-gray-300 text-lg mb-8 leading-relaxed">
+                    Experience the Mediterranean like never before. Stay in a centuries-old villa perched on the cliffs of Positano, complete with a private chef, yacht access, and unparalleled sunset views.
+                </p>
+                <a href="destinations.html" class="text-gold border-b border-gold pb-1 hover:text-white hover:border-white transition-all duration-300 uppercase tracking-widest text-sm">Explore More</a>
+            </div>
+            <div class="slide-in-right relative group">
+                <div class="overflow-hidden rounded-sm">
+                    <img src="images/amalfi.jpg" alt="Amalfi Coast" class="w-full h-[500px] object-cover transition-transform duration-1000 group-hover:scale-110">
+                </div>
+                <!-- <div class="absolute -bottom-6 -left-6 bg-gold p-8 hidden md:block shadow-2xl">
+                    <p class="text-black font-luxury text-xl font-bold italic">Exclusive Summer 2026</p>
+                </div>
+            </div> -->
+            <div class="absolute bottom-4 left-4 bg-yellow-500/90 backdrop-blur-sm px-4 py-2 rounded-lg shadow-md">
+    <p class="text-black font-medium text-sm italic">
+        Exclusive Summer 2026
+    </p>
+</div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="py-24 bg-black">
+        <div class="container mx-auto px-6 text-center mb-16">
+            <h2 class="text-4xl md:text-5xl font-luxury mb-4 fade-in">Unmatched Services</h2>
+            <div class="w-20 h-px bg-gold mx-auto fade-in"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 grid md:grid-cols-4 gap-6">
+            <!-- Service Card 1 -->
+            <div class="service-card p-10 group fade-in">
+                <div class="text-gold text-3xl mb-6 transition-transform duration-500 group-hover:scale-110"><i class="fas fa-plane-departure"></i></div>
+                <h4 class="text-xl font-luxury mb-4 group-hover:text-gold transition-colors duration-300">Private Aviation</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Arrive in style with our global network of private jet charters.</p>
+            </div>
+            <!-- Service Card 2 -->
+            <div class="service-card p-10 group fade-in">
+                <div class="text-gold text-3xl mb-6 transition-transform duration-500 group-hover:scale-110"><i class="fas fa-ship"></i></div>
+                <h4 class="text-xl font-luxury mb-4 group-hover:text-gold transition-colors duration-300">Yacht Charters</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Sail the azure waters of the Mediterranean or Caribbean on elite vessels.</p>
+            </div>
+            <!-- Service Card 3 -->
+            <div class="service-card p-10 group fade-in">
+                <div class="text-gold text-3xl mb-6 transition-transform duration-500 group-hover:scale-110"><i class="fas fa-hotel"></i></div>
+                <h4 class="text-xl font-luxury mb-4 group-hover:text-gold transition-colors duration-300">Ultra-Luxury Villas</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Handpicked estates with full staffing and absolute privacy.</p>
+            </div>
+            <!-- Service Card 4 -->
+            <div class="service-card p-10 group fade-in">
+                <div class="text-gold text-3xl mb-6 transition-transform duration-500 group-hover:scale-110"><i class="fas fa-user-tie"></i></div>
+                <h4 class="text-xl font-luxury mb-4 group-hover:text-gold transition-colors duration-300">24/7 Concierge</h4>
+                <p class="text-gray-500 text-sm leading-relaxed">Your personal assistant available anytime, anywhere in the world.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-gray pt-24 pb-12 border-t border-gold/10">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="text-3xl font-luxury font-bold text-gold tracking-widest uppercase mb-8 block">Elite Voyages</a>
+                    <p class="text-gray-400 max-w-md leading-relaxed">
+                        The world's leading luxury travel agency. We craft extraordinary journeys for individuals who seek the absolute best in life. Discover a new standard of exploration.
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-gold font-luxury text-xl mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-500 text-sm uppercase tracking-widest">
+                        <li><a href="about.html" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="destinations.html" class="hover:text-gold transition-colors">Destinations</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-gold font-luxury text-xl mb-6">Follow Us</h5>
+                    <div class="flex space-x-6 text-2xl text-gray-500">
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gold/5 pt-12 text-center text-gray-600 text-xs tracking-widest uppercase">
+                &copy; 2026 Elite Voyages. All Rights Reserved. | <a href="#" class="hover:text-gold">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#" id="back-to-top" class="fixed bottom-10 right-10 bg-gold text-black w-12 h-12 flex items-center justify-center rounded-full shadow-lg z-50 hover:bg-white transition-colors duration-300">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

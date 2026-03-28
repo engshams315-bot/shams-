@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Elite Voyages</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        'dark-gold': '#996515',
+                        'dark-gray': '#1A1A1A',
+                        black: '#0A0A0A',
+                    },
+                    fontFamily: {
+                        luxury: ['Cormorant Garamond', 'serif'],
+                        body: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white font-body">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 transition-all duration-500 bg-black/80 backdrop-blur-md">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-luxury font-bold text-gold tracking-widest uppercase">Elite Voyages</a>
+            
+            <div class="hidden md:flex space-x-10 uppercase text-xs tracking-[0.2em] font-medium">
+                <a href="index.html" class="hover:text-gold transition-colors duration-300">Home</a>
+                <a href="about.html" class="hover:text-gold transition-colors duration-300">About</a>
+                <a href="services.html" class="hover:text-gold transition-colors duration-300">Services</a>
+                <a href="destinations.html" class="hover:text-gold transition-colors duration-300">Destinations</a>
+                <a href="contact.html" class="text-gold hover:text-white transition-colors duration-300">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-6">
+                <button id="theme-toggle" class="text-gold text-xl focus:outline-none hover:scale-110 transition-transform">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="mobile-menu-btn" class="md:hidden text-gold text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="fixed inset-0 bg-black z-[100] flex flex-col justify-center items-center text-center space-y-8 uppercase text-xl font-luxury tracking-widest overflow-hidden">
+        <button id="mobile-menu-close" class="absolute top-10 right-10 text-gold text-3xl">
+            <i class="fas fa-times"></i>
+        </button>
+        <a href="index.html" class="hover:text-gold">Home</a>
+        <a href="about.html" class="hover:text-gold">About</a>
+        <a href="services.html" class="hover:text-gold">Services</a>
+        <a href="destinations.html" class="hover:text-gold">Destinations</a>
+        <a href="contact.html" class="text-gold hover:text-white">Contact</a>
+    </div>
+
+    <!-- Page Header -->
+    <section class="relative pt-48 pb-24 bg-black overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <h1 class="text-5xl md:text-7xl font-luxury font-bold mb-6 tracking-tight fade-in">
+                Begin Your <span class="text-gold italic">Voyage</span>
+            </h1>
+            <p class="text-lg md:text-xl font-light mb-10 max-w-2xl mx-auto tracking-widest uppercase opacity-80 zoom-in">
+                Let us curate your next extraordinary escape.
+            </p>
+        </div>
+        <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-gold/30 to-transparent"></div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-24 bg-black">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-20">
+                <div class="slide-in-left">
+                    <h2 class="text-4xl font-luxury mb-8">Inquiry <span class="text-gold">Details</span></h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-12">
+                        Complete the form below and one of our dedicated travel specialists will contact you within 24 hours to begin crafting your bespoke itinerary.
+                    </p>
+
+                    <div class="space-y-8">
+                        <div class="flex items-start">
+                            <div class="text-gold text-2xl mt-1 mr-6"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4 class="text-xl font-luxury text-white mb-2 uppercase tracking-widest">Global Headquarters</h4>
+                                <p class="text-gray-500">1200 Avenue of the Americas, New York, NY 10036</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-gold text-2xl mt-1 mr-6"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h4 class="text-xl font-luxury text-white mb-2 uppercase tracking-widest">Telephone</h4>
+                                <p class="text-gray-500">+1 (800) 555-ELITE</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="text-gold text-2xl mt-1 mr-6"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4 class="text-xl font-luxury text-white mb-2 uppercase tracking-widest">Email</h4>
+                                <p class="text-gray-500">concierge@elitevoyages.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide-in-right">
+                    <form id="contact-form" class="space-y-6 bg-dark-gray p-10 border border-gold/10 rounded-sm">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest text-gold mb-2">First Name</label>
+                                <input type="text" id="first-name" class="w-full px-4 py-3 focus:outline-none" placeholder="Enter your first name">
+                                <span class="error-msg text-[10px] text-red-500 mt-1 hidden">First name is required</span>
+                            </div>
+                            <div>
+                                <label class="block text-[10px] uppercase tracking-widest text-gold mb-2">Last Name</label>
+                                <input type="text" id="last-name" class="w-full px-4 py-3 focus:outline-none" placeholder="Enter your last name">
+                                <span class="error-msg text-[10px] text-red-500 mt-1 hidden">Last name is required</span>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-widest text-gold mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 focus:outline-none" placeholder="Enter your email address">
+                            <span class="error-msg text-[10px] text-red-500 mt-1 hidden">Please enter a valid email address</span>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-widest text-gold mb-2">Preferred Destination</label>
+                            <select id="destination" class="w-full px-4 py-3 bg-transparent border border-gold/30 text-gray-400 focus:border-gold focus:outline-none">
+                                <option value="">Select a destination</option>
+                                <option value="maldives">The Maldives</option>
+                                <option value="alps">Swiss Alps</option>
+                                <option value="japan">Japan</option>
+                                <option value="safari">Tanzania Safari</option>
+                                <option value="greece">Santorini, Greece</option>
+                                <option value="other">Other / Multi-destination</option>
+                            </select>
+                            <span class="error-msg text-[10px] text-red-500 mt-1 hidden">Please select a destination</span>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase tracking-widest text-gold mb-2">Your Message</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 focus:outline-none" placeholder="Tell us about your dream voyage..."></textarea>
+                            <span class="error-msg text-[10px] text-red-500 mt-1 hidden">Message is required</span>
+                        </div>
+                        <button type="submit" class="btn-luxury w-full text-sm tracking-[0.3em] uppercase glow-gold">
+                            Send Inquiry
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-gray pt-24 pb-12 border-t border-gold/10">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="index.html" class="text-3xl font-luxury font-bold text-gold tracking-widest uppercase mb-8 block">Elite Voyages</a>
+                    <p class="text-gray-400 max-w-md leading-relaxed">
+                        The world's leading luxury travel agency. We craft extraordinary journeys for individuals who seek the absolute best in life. Discover a new standard of exploration.
+                    </p>
+                </div>
+                <div>
+                    <h5 class="text-gold font-luxury text-xl mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-500 text-sm uppercase tracking-widest">
+                        <li><a href="about.html" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="destinations.html" class="hover:text-gold transition-colors">Destinations</a></li>
+                        <li><a href="services.html" class="hover:text-gold transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-gold font-luxury text-xl mb-6">Follow Us</h5>
+                    <div class="flex space-x-6 text-2xl text-gray-500">
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-gold transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gold/5 pt-12 text-center text-gray-600 text-xs tracking-widest uppercase">
+                &copy; 2026 Elite Voyages. All Rights Reserved. | <a href="#" class="hover:text-gold">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#" id="back-to-top" class="fixed bottom-10 right-10 bg-gold text-black w-12 h-12 flex items-center justify-center rounded-full shadow-lg z-50 hover:bg-white transition-colors duration-300">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Custom Success Popup -->
+    <div id="custom-success-alert" class="custom-alert">
+        <i class="fas fa-check-circle"></i>
+        <span>Message sent successfully!</span>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
